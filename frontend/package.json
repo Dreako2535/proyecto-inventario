@@ -1,0 +1,8 @@
+{
+  "name": "inventario-frontend",
+  "version": "1.0.0",
+  "description": "Interfaz en Vanilla JS que consume la API de inventario",
+  "scripts": {
+    "dev": "npx serve -l 5500 ."
+  }
+}
