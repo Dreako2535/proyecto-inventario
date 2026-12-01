@@ -1,6 +1,6 @@
 # Inventario de productos — Ingeniería de Software III
 
-Proyecto con **backend por capas** (Sesión 6) y **frontend integrado** (Sesión 11).
+Proyecto con **backend por capas**  y **frontend integrado** .
 
 **Entidad elegida: `Producto`.** Sistema de inventario para un pequeño negocio: permite registrar productos con nombre, categoría, precio, stock y descripción, y mantenerlos actualizados.
 
